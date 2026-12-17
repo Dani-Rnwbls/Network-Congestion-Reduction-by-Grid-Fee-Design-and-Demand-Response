@@ -1,0 +1,13 @@
+# Python 3.12. Pinned to the environment that produced the published CSV tables.
+numpy==2.2.5
+pandas==2.3.3
+scipy==1.15.3
+openpyxl==3.1.5
+matplotlib==3.10.7
+pandapower==3.3.0
+numba==0.63.1
+tensorflow==2.19.0
+
+# MILP solver binding. A local Gurobi license is required (free for academic use):
+# https://www.gurobi.com/academia/
+gurobipy==12.0.1

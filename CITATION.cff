@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code or these data, please cite the accompanying paper.
+  Add the paper DOI here before the Zenodo upload.
+title: >-
+  Network Congestion Reduction by Grid Fee Design and Demand Response:
+  replication package
+type: software
+authors:
+  - family-names: Friedrich
+    given-names: Daniel
+    orcid: "https://orcid.org/0009-0000-4561-3554"
+    affiliation: "Department of Industrial Engineering, University of Applied Sciences Jena"
+  - family-names: Schirmer
+    given-names: Matthias
+    affiliation: "Department of Industrial Engineering, University of Applied Sciences Jena"
+  - family-names: Li
+    given-names: Pu
+    email: pu.li@tu-ilmenau.de
+    affiliation: "Group of Process Optimization, Technische Universität Ilmenau"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+keywords:
+  - smart grid
+  - demand response
+  - grid fee
+  - home energy management
+  - low-voltage network
+abstract: >-
+  Replication package for the Monte Carlo assessment of flat, time-of-use,
+  capacity-based, and forecast-driven day-ahead grid fees on a 53-household
+  low-voltage feeder. Household scheduling is a mixed-integer linear program,
+  transformer loading is forecast with a bidirectional LSTM, and congestion
+  is evaluated with AC time-series power flow.
