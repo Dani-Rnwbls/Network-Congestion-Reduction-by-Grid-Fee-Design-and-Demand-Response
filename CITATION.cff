@@ -9,10 +9,12 @@ type: software
 authors:
   - family-names: Friedrich
     given-names: Daniel
+    email: daniel.friedrich@eah-jena.de
     orcid: "https://orcid.org/0009-0000-4561-3554"
     affiliation: "Department of Industrial Engineering, University of Applied Sciences Jena"
   - family-names: Schirmer
     given-names: Matthias
+    email: matthias.schirmer@eah-jena.de
     affiliation: "Department of Industrial Engineering, University of Applied Sciences Jena"
   - family-names: Li
     given-names: Pu
